@@ -1,0 +1,620 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Project Constellation (concept preview) | AMPLIFYE LLC</title>
+<meta name="description" content="Concept preview prepared by AMPLIFYE LLC for Meridian International Center's Project Constellation RFP. Placeholder content; not an official site.">
+<style>
+:root{--blue:#006699;--blue2:#00547e;--navy:#071a33;--navy2:#0b2a4f;--ink:#1d2433;--text:#2b3445;--muted:#5a6478;--line:#dde2ea;--paper:#f5f7fa;--card:#fff;--gold:#e8b04a;--sky:#7fd3ff;--focus:#ffbf47;--display:"Avenir Next Condensed","Roboto Condensed","Arial Narrow","Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--text);background:#fff;-webkit-font-smoothing:antialiased}
+a{color:var(--blue)}a:hover{color:var(--navy)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+h1,h2,h3{color:var(--ink);line-height:1.15}
+.display{font-family:var(--display);font-stretch:condensed;text-transform:uppercase;letter-spacing:.01em;font-weight:700}
+.skip{position:absolute;left:-999px;top:0;background:var(--focus);color:#000;padding:.6rem 1rem;z-index:99}.skip:focus{left:1rem}
+.wrap{max-width:1180px;margin:0 auto;padding:0 1.5rem}
+/* utility bar */
+.util{background:var(--blue);color:#fff;font-size:.82rem}
+.util .wrap{display:flex;align-items:center;gap:.8rem;min-height:36px;flex-wrap:wrap}
+.pill{display:inline-block;background:#fff;color:var(--blue2);font-weight:800;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;padding:.15rem .55rem;border-radius:999px}
+.util span.note{opacity:.95}
+/* header */
+header.site{background:#fff;position:sticky;top:0;z-index:30;border-bottom:1px solid var(--line);box-shadow:0 2px 12px rgba(7,26,51,.05)}
+.bar{display:flex;align-items:center;gap:1rem;min-height:76px}
+.brand{display:flex;align-items:center;gap:.75rem;text-decoration:none;color:var(--navy)}
+.brand .name{font-family:var(--display);font-stretch:condensed;font-weight:800;font-size:1.45rem;letter-spacing:.04em;line-height:1;text-transform:uppercase}
+.brand small{display:block;font:600 .68rem/1.2 system-ui,-apple-system,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-top:.25rem}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;list-style:none;margin:0;padding:0;align-items:center}
+nav.main li+li:not(.cta){border-left:1px solid var(--line)}
+nav.main a{display:block;color:var(--blue);text-decoration:none;padding:.35rem 1rem;font-family:var(--display);font-stretch:condensed;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:.95rem}
+nav.main a:hover,nav.main a[aria-current="page"]{color:var(--navy);text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+nav.main .cta{margin-left:.6rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;border:0;border-radius:4px;padding:.8rem 1.3rem;font:700 .95rem/1 system-ui,-apple-system,Arial,sans-serif;cursor:pointer;text-decoration:none;letter-spacing:.01em}
+nav.main .btn{color:#fff;font-family:system-ui,-apple-system,Arial,sans-serif;text-transform:none;letter-spacing:0;padding:.7rem 1rem}
+nav.main .btn:hover{color:#fff;text-decoration:none}
+.btn.primary{background:var(--blue);color:#fff}.btn.primary:hover{background:var(--blue2);color:#fff}
+.btn.navy{background:var(--navy);color:#fff}.btn.navy:hover{background:#0f2f57;color:#fff}
+.btn.light{background:#fff;color:var(--navy)}.btn.light:hover{background:#e9f4fb;color:var(--navy)}
+.btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.7)}.btn.ghost:hover{background:rgba(255,255,255,.12);color:#fff}
+.btn.outline{background:#fff;color:var(--blue);box-shadow:inset 0 0 0 2px var(--blue)}.btn.outline:hover{background:#eef7fc;color:var(--blue2)}
+.btn.small{padding:.5rem .8rem;font-size:.85rem}
+.menu-toggle{display:none;margin-left:auto;background:#fff;border:2px solid var(--blue);color:var(--blue);border-radius:4px;padding:.45rem .8rem;font:700 .9rem system-ui,Arial,sans-serif}
+@media (max-width:980px){.menu-toggle{display:block}nav.main{display:none;position:absolute;left:0;right:0;top:76px;background:#fff;border-bottom:1px solid var(--line)}nav.main.open{display:block}nav.main ul{flex-direction:column;align-items:stretch;padding:.5rem 1.5rem 1.2rem}nav.main li+li:not(.cta){border-left:0;border-top:1px solid var(--line)}nav.main a{padding:.8rem 0}nav.main .cta{margin:.6rem 0 0}}
+/* hero */
+.hero{position:relative;color:#fff;background:linear-gradient(180deg,#040f22 0%,#071a33 55%,#0b2a4f 100%);overflow:hidden;isolation:isolate}
+.hero .art{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.hero .wrap{padding:5.5rem 1.5rem 7.5rem;max-width:1180px}
+.eyebrow{display:inline-flex;align-items:center;gap:.6rem;text-transform:uppercase;letter-spacing:.16em;font-size:.78rem;font-weight:800;color:var(--sky)}
+.eyebrow:before{content:"";width:28px;height:2px;background:currentColor}
+.hero h1{color:#fff;font-size:clamp(2.6rem,6.2vw,5rem);line-height:.98;margin:1rem 0 1.2rem;max-width:12.5em}
+.hero h1 em{font-style:normal;color:var(--sky)}
+.hero p.lede{font-size:1.2rem;color:#d7e3f5;max-width:37rem;margin:0}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+/* stats strip */
+.strip{position:relative;z-index:2;margin-top:-4.2rem}
+.strip .grid{background:#fff;border-radius:6px;box-shadow:0 18px 40px rgba(7,26,51,.16);padding:0;gap:0;overflow:hidden}
+.stat{padding:1.4rem 1.5rem;border-left:1px solid var(--line)}
+.stat:first-child{border-left:0}
+.stat b{display:block;font-family:var(--display);font-stretch:condensed;text-transform:uppercase;font-size:1.55rem;color:var(--blue);line-height:1.05}
+.stat span{color:var(--muted);font-size:.9rem}
+@media (max-width:900px){.stat:nth-child(3){border-left:0}.stat:nth-child(n+3){border-top:1px solid var(--line)}}
+@media (max-width:600px){.stat{border-left:0;border-top:1px solid var(--line)}.stat:first-child{border-top:0}}
+/* sections */
+section.block{padding:5rem 0}
+section.block.tint{background:var(--paper)}
+section.block.dark{background:var(--navy);color:#dbe6f6}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1.5rem;margin-bottom:2rem;flex-wrap:wrap}
+h2.sec{font-size:clamp(2rem,3.6vw,2.8rem);margin:.5rem 0 .3rem;color:var(--navy)}
+.dark h2.sec{color:#fff}
+p.sub{color:var(--muted);max-width:44rem;margin:0;font-size:1.05rem}
+.grid{display:grid;gap:1.4rem}.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:900px){.g3,.g4{grid-template-columns:1fr 1fr}}@media (max-width:600px){.g3,.g2,.g4{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1.5rem;display:flex;flex-direction:column;gap:.55rem;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(7,26,51,.1)}
+.card h3{margin:0;font-size:1.15rem;color:var(--navy)}.card p{margin:0;color:var(--muted)}
+.card .more{margin-top:auto;padding-top:.6rem;font-weight:700;text-decoration:none}
+.card .more:after{content:" →"}
+.pillar{border-top:4px solid var(--blue)}
+.pillar .num{font-family:var(--display);font-stretch:condensed;font-size:2.6rem;font-weight:800;color:#c9dcea;line-height:1}
+.tag{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:.2rem .55rem;border-radius:3px;background:#e3f1f8;color:var(--blue2);margin:0 .3rem .2rem 0}
+.tag.gold{background:#fbefd6;color:#6b4a00}.tag.navy{background:var(--navy);color:#fff}.tag.gray{background:#eef0f4;color:#3c4658;text-transform:none;letter-spacing:0;font-weight:600}
+.page{display:none}.page.active{display:block}
+.page-head{position:relative;background:linear-gradient(120deg,#071a33,#0b3a66);color:#fff;padding:3.4rem 0 3rem;overflow:hidden;isolation:isolate}
+.page-head:after{content:"";position:absolute;right:-120px;top:-160px;width:520px;height:520px;border-radius:50%;border:1px solid rgba(127,211,255,.25);box-shadow:0 0 0 60px rgba(127,211,255,.04),0 0 0 140px rgba(127,211,255,.03);z-index:-1}
+.page-head h1{color:#fff;margin:.5rem 0 .6rem;font-size:clamp(2.2rem,4.5vw,3.4rem)}.page-head p{color:#cfdcf0;margin:0;max-width:46rem;font-size:1.08rem}
+.crumbs{font-size:.85rem;color:#a9bddb}.crumbs a{color:#fff}
+.filters{display:flex;flex-wrap:wrap;gap:1rem;align-items:flex-end;margin:0 0 1.5rem;background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:1rem}
+label{font-weight:700;font-size:.9rem;display:block;margin-bottom:.35rem;color:var(--ink)}
+select,input[type=text],input[type=email],textarea,input[type=search]{font:inherit;font-size:1rem;padding:.65rem .75rem;border:2px solid #8f9bb3;border-radius:4px;background:#fff;color:var(--text);width:100%}
+select:focus,input:focus,textarea:focus{border-color:var(--blue)}
+textarea{min-height:130px}
+.field{margin-bottom:1.1rem}.hint{font-size:.85rem;color:var(--muted);margin:.3rem 0 0}
+.ev-month{font-family:var(--display);font-stretch:condensed;font-size:1.3rem;text-transform:uppercase;color:var(--blue);margin:2rem 0 .7rem;border-bottom:2px solid var(--line);padding-bottom:.4rem}
+.ev{display:grid;grid-template-columns:84px 1fr auto;gap:1.2rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:6px;padding:1.1rem;margin-bottom:.8rem;transition:box-shadow .2s}
+.ev:hover{box-shadow:0 10px 24px rgba(7,26,51,.08)}
+.date{min-width:64px;text-align:center;border-radius:4px;padding:.45rem .3rem;font-family:var(--display);font-stretch:condensed;font-weight:800;font-size:1.9rem;line-height:1;background:var(--blue);color:#fff}
+.date span{display:block;font-size:.78rem;letter-spacing:.12em;margin-bottom:.15rem;color:#cfe9f7}
+.ev h3{margin:0 0 .25rem;font-size:1.12rem;color:var(--navy)}.ev p{margin:0;color:var(--muted);font-size:.95rem}
+@media (max-width:640px){.ev{grid-template-columns:70px 1fr}.ev .btn{grid-column:1/-1}}
+.empty{padding:1rem;border:1px dashed var(--line);border-radius:6px;color:var(--muted);background:#fff}
+/* upcoming list on home */
+.uplist{display:grid;gap:.8rem}
+.up{display:flex;gap:1rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:6px;padding:.9rem 1rem}
+.up a{font-weight:700;color:var(--navy);text-decoration:none}.up a:hover{text-decoration:underline}
+.up p{margin:.15rem 0 0;font-size:.88rem;color:var(--muted)}
+/* feature */
+.feature{display:grid;grid-template-columns:1.1fr 1fr;border-radius:6px;overflow:hidden;background:#fff;border:1px solid var(--line)}
+.feature .art{min-height:300px;background:radial-gradient(circle at 70% 120%,#1d7cc0 0,#0b3a66 38%,#071a33 70%)}
+.feature .art svg{width:100%;height:100%;display:block}
+.feature .body{padding:2rem;display:flex;flex-direction:column;gap:.7rem;justify-content:center}
+@media (max-width:820px){.feature{grid-template-columns:1fr}}
+.band{position:relative;background:linear-gradient(110deg,var(--blue2),var(--blue) 55%,#0a7fb8);color:#fff;border-radius:6px;padding:2.6rem;display:grid;grid-template-columns:1.3fr 1fr;gap:2rem;align-items:center;overflow:hidden}
+.band h2{color:#fff;margin:0 0 .6rem;font-size:clamp(1.9rem,3.2vw,2.5rem)}.band p{margin:0;color:#e2f2fb}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}.steps li{counter-increment:s;display:flex;gap:.8rem;align-items:center;margin:.55rem 0;color:#fff;font-weight:600}
+.steps li:before{content:counter(s);width:30px;height:30px;border-radius:50%;background:#fff;color:var(--blue2);display:grid;place-items:center;font-weight:800;flex:none}
+@media (max-width:760px){.band{grid-template-columns:1fr;padding:1.8rem}}
+.notice{background:#e8f4fa;border-left:5px solid var(--blue);padding:.9rem 1.1rem;color:#0f3550;font-size:.95rem;border-radius:0 4px 4px 0}
+.toast{position:fixed;left:50%;bottom:1.2rem;transform:translateX(-50%);background:var(--navy);color:#fff;padding:.85rem 1.2rem;border-radius:6px;box-shadow:0 8px 30px rgba(0,0,0,.25);z-index:60;max-width:92vw;display:none}
+.toast.show{display:block}
+footer.site{background:#1f2633;color:#c4ccd9;padding:3.2rem 0 1.6rem;font-size:.93rem}
+footer.site a{color:#fff}footer.site .cols{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:2rem}
+footer.site h2{color:#fff;font-size:1.05rem;margin:0 0 .6rem}
+footer.site ul{list-style:none;padding:0;margin:0;line-height:2}
+@media (max-width:760px){footer.site .cols{grid-template-columns:1fr}}
+.fineprint{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;color:#9aa6ba}
+.cookie{position:fixed;right:1rem;bottom:1rem;max-width:390px;background:#fff;border-top:5px solid var(--blue);border-radius:6px;box-shadow:0 14px 40px rgba(7,26,51,.22);padding:1.1rem 1.2rem;z-index:50}
+.cookie h2{font-size:1.05rem;margin:0 0 .35rem;color:var(--navy)}.cookie p{margin:0 0 .8rem;font-size:.9rem;color:var(--muted)}
+.cookie .row{display:flex;gap:.5rem;flex-wrap:wrap}
+.tour{position:fixed;left:1rem;bottom:1rem;z-index:45}
+.tour .btn{background:var(--gold);color:#241800;box-shadow:0 8px 20px rgba(0,0,0,.18)}
+.tour-panel{display:none;position:fixed;left:1rem;bottom:4.4rem;width:min(420px,92vw);max-height:70vh;overflow:auto;background:#fff;border:1px solid var(--line);border-radius:6px;box-shadow:0 14px 40px rgba(7,26,51,.22);padding:1.1rem 1.2rem;z-index:46}
+.tour-panel.open{display:block}.tour-panel h2{font-size:1.05rem;margin:0 0 .5rem;color:var(--navy)}.tour-panel li{margin:.35rem 0;font-size:.9rem}
+/* member area */
+.m-top{background:var(--navy);color:#fff}
+.m-top .wrap{display:flex;align-items:center;gap:1rem;min-height:54px;flex-wrap:wrap}
+.m-top b{font-family:var(--display);font-stretch:condensed;text-transform:uppercase;letter-spacing:.06em;font-size:1.1rem}
+.m-top .who{margin-left:auto;font-size:.85rem;color:#b9c9e2}
+.m-shell{display:grid;grid-template-columns:240px 1fr;gap:1.8rem;padding:2rem 0 4rem}
+@media (max-width:820px){.m-shell{grid-template-columns:1fr}}
+.m-nav{background:#fff;border:1px solid var(--line);border-radius:6px;padding:.5rem;align-self:start;position:sticky;top:96px}
+.m-nav a{display:block;padding:.65rem .8rem;border-radius:4px;text-decoration:none;color:var(--ink);font-weight:600;font-size:.94rem;border-left:4px solid transparent}
+.m-nav a[aria-current="page"],.m-nav a:hover{background:#e8f4fa;color:var(--blue2);border-left-color:var(--blue)}
+.rolebar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:.75rem 1rem;margin-bottom:1.3rem}
+.rolebar fieldset{border:0;margin:0;padding:0;display:flex;gap:.4rem;flex-wrap:wrap;align-items:center}
+.rolebar legend{float:left;font-weight:800;margin-right:.5rem;font-size:.9rem;color:var(--ink)}
+.rolebar input{position:absolute;opacity:0}.rolebar label{margin:0;padding:.38rem .8rem;border-radius:999px;border:2px solid #b8c2d3;cursor:pointer;font-size:.85rem;background:#fff}
+.rolebar input:checked+label{background:var(--blue);color:#fff;border-color:var(--blue)}
+.rolebar input:focus-visible+label{outline:3px solid var(--focus)}
+.kpi{background:#fff;border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:6px;padding:1.1rem}.kpi b{display:block;font-family:var(--display);font-stretch:condensed;font-size:2.2rem;color:var(--navy);line-height:1}.kpi span{color:var(--muted);font-size:.88rem}
+.bars{display:grid;gap:.65rem;background:#fff;border:1px solid var(--line);border-radius:6px;padding:1.2rem}.barrow{display:grid;grid-template-columns:160px 1fr 44px;gap:.7rem;align-items:center;font-size:.9rem}
+.barrow .track{background:#eef0f4;border-radius:3px;height:16px;overflow:hidden}.barrow .fill{height:100%;background:linear-gradient(90deg,var(--blue),#2aa3d8)}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);font-size:.94rem}
+th,td{text-align:left;padding:.75rem .85rem;border-bottom:1px solid var(--line);vertical-align:top}th{background:#eef3f8;color:var(--navy);font-size:.78rem;text-transform:uppercase;letter-spacing:.07em}
+.person{display:flex;gap:.9rem;align-items:flex-start}
+.avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--navy));color:#fff;display:grid;place-items:center;font-weight:800;flex:none}
+.lock{font-size:.84rem;color:var(--muted)}
+.mfa{display:flex;gap:.5rem;margin:.6rem 0}.mfa span{width:42px;height:50px;border:2px solid #8f9bb3;border-radius:4px;display:grid;place-items:center;font-weight:800;font-size:1.25rem;background:#fff;color:var(--navy)}
+.log{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.8rem;background:#0b1730;color:#cfe3ff;border-radius:6px;padding:.9rem;max-height:200px;overflow:auto;white-space:pre-wrap}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hp{position:absolute;left:-5000px}
+.m-h1{margin-top:0;font-size:2rem;color:var(--navy)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="util" role="note"><div class="wrap"><span class="pill">Concept preview</span><span class="note">Prepared by AMPLIFYE LLC for Meridian's Project Constellation RFP. Not an official site; content is placeholder.</span></div></div>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="#/" aria-label="Project Constellation home">
+      <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="#006699"/><g stroke="#e8b04a" stroke-width="1.6" fill="none" stroke-linecap="round"><path d="M9 29 L17 21 L25 25 L35 12"/><path d="M17 21 L20 10"/></g><g fill="#fff"><circle cx="9" cy="29" r="2.4"/><circle cx="17" cy="21" r="2.4"/><circle cx="25" cy="25" r="2.4"/><circle cx="35" cy="12" r="2.9"/><circle cx="20" cy="10" r="2"/></g></svg>
+      <span><span class="name">Project Constellation</span><small>U.S. space partnership network</small></span>
+    </a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="mainnav">Menu</button>
+    <nav class="main" id="mainnav" aria-label="Main">
+      <ul>
+        <li><a href="#/about">About</a></li>
+        <li><a href="#/events">Events</a></li>
+        <li><a href="#/opportunities">Opportunities</a></li>
+        <li><a href="#/resources">Resources</a></li>
+        <li><a href="#/stories">Stories</a></li>
+        <li><a href="#/contact">Contact</a></li>
+        <li class="cta"><a class="btn navy" href="#/members">Member sign-in</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<!-- HOME -->
+<div class="page" data-route="/" data-title="Home">
+  <section class="hero">
+    <svg class="art" viewBox="0 0 1440 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+      <defs>
+        <radialGradient id="earth" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#2f8fd6"/><stop offset=".45" stop-color="#0e4f8a"/><stop offset="1" stop-color="#041b36"/></radialGradient>
+        <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset=".86" stop-color="#7fd3ff" stop-opacity="0"/><stop offset=".93" stop-color="#7fd3ff" stop-opacity=".55"/><stop offset="1" stop-color="#7fd3ff" stop-opacity="0"/></radialGradient>
+        <linearGradient id="shade" x1="0" x2="1"><stop offset="0" stop-color="#040f22" stop-opacity=".92"/><stop offset=".55" stop-color="#040f22" stop-opacity=".35"/><stop offset="1" stop-color="#040f22" stop-opacity="0"/></linearGradient>
+      </defs>
+      <g id="starfield"></g>
+      <circle cx="1240" cy="1010" r="700" fill="url(#glow)"/>
+      <circle cx="1240" cy="1010" r="610" fill="url(#earth)"/>
+      <g fill="none" stroke="#7fd3ff" stroke-opacity=".22" stroke-width="1.2">
+        <ellipse cx="1240" cy="1010" rx="860" ry="330" transform="rotate(-16 1240 1010)" stroke-dasharray="4 7"/>
+        <ellipse cx="1240" cy="1010" rx="980" ry="420" transform="rotate(-24 1240 1010)"/>
+      </g>
+      <g fill="#fff"><rect x="1012" y="548" width="10" height="5" rx="1"/><rect x="1006" y="549" width="5" height="3" fill="#7fd3ff"/><rect x="1023" y="549" width="5" height="3" fill="#7fd3ff"/></g>
+      <g fill="#fff"><rect x="1352" y="388" width="10" height="5" rx="1"/><rect x="1346" y="389" width="5" height="3" fill="#7fd3ff"/><rect x="1363" y="389" width="5" height="3" fill="#7fd3ff"/></g>
+      <g stroke="#e8b04a" stroke-opacity=".75" stroke-width="1.3" fill="none"><polyline points="880,150 985,108 1090,175 1205,128 1300,215 1200,300"/><line x1="1090" y1="175" x2="1120" y2="265"/></g>
+      <g fill="#fff"><circle cx="880" cy="150" r="3.4"/><circle cx="985" cy="108" r="3"/><circle cx="1090" cy="175" r="4"/><circle cx="1205" cy="128" r="3.2"/><circle cx="1300" cy="215" r="3.6"/><circle cx="1200" cy="300" r="3"/><circle cx="1120" cy="265" r="2.6"/></g>
+      <rect width="1440" height="720" fill="url(#shade)"/>
+    </svg>
+    <div class="wrap">
+      <div class="eyebrow">A year-round U.S. Government initiative</div>
+      <h1 class="display">Connecting emerging space nations with <em>U.S. expertise</em></h1>
+      <p class="lede">Project Constellation links governments, industry, universities and entrepreneurs with U.S. policy, technical and commercial partners, for responsible space development and shared opportunity.</p>
+      <div class="ctas"><a class="btn light" href="#/opportunities">Explore opportunities</a><a class="btn ghost" href="#/contact">Register your interest</a></div>
+    </div>
+  </section>
+
+  <div class="wrap strip">
+    <div class="grid g4">
+      <div class="stat"><b>Policy</b><span>Briefings and exchanges on space policy and regulation</span></div>
+      <div class="stat"><b>Technical</b><span>Training and assistance from U.S. experts</span></div>
+      <div class="stat"><b>Commercial</b><span>Matchmaking with U.S. companies and universities</span></div>
+      <div class="stat"><b>June 2027</b><span>U.S. Space Forum, Vienna</span></div>
+    </div>
+  </div>
+
+  <section class="block">
+    <div class="wrap grid g2" style="align-items:start;gap:3rem">
+      <div>
+        <div class="eyebrow" style="color:var(--blue)">About the initiative</div>
+        <h2 class="sec display">A trusted U.S.-supported network</h2>
+        <p class="sub">Placeholder copy. Project Constellation gives participating countries a direct line to U.S. policy, technical and commercial expertise, through events, training, exchanges and a members-only partnership platform.</p>
+        <p style="margin-top:1.4rem"><a class="btn outline" href="#/about">About Project Constellation</a></p>
+      </div>
+      <div>
+        <div class="sec-head" style="margin-bottom:1rem"><h2 class="display" style="margin:0;color:var(--navy);font-size:1.6rem">Upcoming events</h2><a href="#/events" style="font-weight:700">Full calendar →</a></div>
+        <div class="uplist" id="mini-events"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block tint">
+    <div class="wrap">
+      <div class="sec-head"><div><div class="eyebrow" style="color:var(--blue)">Opportunities</div><h2 class="sec display">Partnership, training and exchange</h2></div><a class="btn outline" href="#/opportunities">See all opportunities</a></div>
+      <div class="grid g3" id="home-opps"></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="sec-head"><div><div class="eyebrow" style="color:var(--blue)">Stories</div><h2 class="sec display">From the network</h2></div><a href="#/stories" style="font-weight:700">All stories and media →</a></div>
+      <div class="feature">
+        <div class="art" aria-hidden="true"><svg viewBox="0 0 600 340" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke="#7fd3ff" stroke-opacity=".35"><circle cx="300" cy="420" r="260"/><circle cx="300" cy="420" r="320" stroke-dasharray="3 6"/></g><g stroke="#e8b04a" stroke-width="1.4" fill="none"><polyline points="120,120 210,80 300,135 400,90 480,150"/></g><g fill="#fff"><circle cx="120" cy="120" r="4"/><circle cx="210" cy="80" r="3.5"/><circle cx="300" cy="135" r="5"/><circle cx="400" cy="90" r="3.5"/><circle cx="480" cy="150" r="4"/></g></svg></div>
+        <div class="body"><span><span class="tag">Partnership spotlight</span><span class="tag gold">Sample</span></span><h3 style="font-size:1.6rem;margin:0;color:var(--navy)">From workshop to ground station</h3><p style="color:var(--muted);margin:0">How a participating agency and a U.S. partner turned a first meeting into a working ground-station partnership. Placeholder story for layout.</p><a class="more" href="#/stories" style="font-weight:700;text-decoration:none">Read the story →</a></div>
+      </div>
+      <div class="grid g3" id="home-stories" style="margin-top:1.4rem"></div>
+    </div>
+  </section>
+
+  <section class="block tint">
+    <div class="wrap grid g2" style="gap:3rem;align-items:start">
+      <div>
+        <div class="eyebrow" style="color:var(--blue)">Resources</div>
+        <h2 class="sec display">NASA and U.S. Government resources</h2>
+        <p class="sub">A curated starting point. The full library, toolkits and webinar archive live in the member platform.</p>
+        <p style="margin-top:1.4rem"><a class="btn outline" href="#/resources">All public resources</a></p>
+      </div>
+      <ul id="home-res" class="uplist" style="list-style:none;padding:0;margin:0"></ul>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="band">
+        <div><h2 class="display">Join the member network</h2><p>Approved members get the partnership database, the resource library, webinar archives and a direct line to request technical assistance.</p><p style="margin-top:1.4rem;display:flex;gap:.7rem;flex-wrap:wrap"><a class="btn light" href="#/contact">Register interest</a><a class="btn ghost" href="#/members">Member sign-in</a></p></div>
+        <ol class="steps"><li>Register your interest</li><li>Meridian reviews your application</li><li>Activate your account with two-step sign-in</li></ol>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ABOUT -->
+<div class="page" data-route="/about" data-title="About">
+  <div class="page-head"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> / About</div><h1 class="display">About Project Constellation</h1><p>A year-round initiative that connects emerging space nations with U.S. policy, technical and commercial expertise.</p></div></div>
+  <section class="block"><div class="wrap grid g2">
+    <div><h2 class="sec display">Why it exists</h2><p>Placeholder copy describing the program's goals: advancing American leadership, economic opportunity and responsible space development through lasting partnerships.</p><p>Meridian International Center runs the initiative with support from the U.S. Department of State. [Funding acknowledgment text to be provided by Meridian.]</p></div>
+    <div class="card"><h3>Who takes part</h3><p>Government officials, space agencies, companies, universities, entrepreneurs and technical experts from participating countries, alongside U.S. partners.</p><p><span class="tag">Governments</span><span class="tag">Industry</span><span class="tag">Academia</span><span class="tag">Entrepreneurs</span></p></div>
+  </div></section>
+</div>
+
+<!-- EVENTS -->
+<div class="page" data-route="/events" data-title="Events">
+  <div class="page-head"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> / Events</div><h1 class="display">Events calendar</h1><p>Forums, webinars, trainings and delegations. Sample events except the 2027 U.S. Space Forum.</p></div></div>
+  <section class="block" style="padding-top:1rem"><div class="wrap">
+    <div class="filters" role="group" aria-label="Filter events">
+      <div><label for="f-type">Type</label><select id="f-type"><option value="">All types</option><option>Forum</option><option>Webinar</option><option>Training</option><option>Delegation</option></select></div>
+      <div><label for="f-format">Format</label><select id="f-format"><option value="">In person and virtual</option><option>In person</option><option>Virtual</option></select></div>
+    </div>
+    <p id="ev-count" class="hint" aria-live="polite"></p>
+    <div id="ev-list"></div>
+  </div></section>
+</div>
+
+<!-- OPPORTUNITIES -->
+<div class="page" data-route="/opportunities" data-title="Opportunities">
+  <div class="page-head"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> / Opportunities</div><h1 class="display">Partnership, training and exchange opportunities</h1><p>Commercial and academic engagement opportunities, updated by Meridian editors. Sample listings.</p></div></div>
+  <section class="block" style="padding-top:1rem"><div class="wrap">
+    <div class="filters" role="group" aria-label="Filter opportunities">
+      <div><label for="o-kind">Kind</label><select id="o-kind"><option value="">All</option><option>Partnership</option><option>Training</option><option>Exchange</option><option>Academic</option><option>Commercial</option></select></div>
+      <div style="flex:1;min-width:220px"><label for="o-q">Search</label><input id="o-q" type="search" placeholder="e.g. Earth observation"></div>
+    </div>
+    <p id="o-count" class="hint" aria-live="polite"></p>
+    <div class="grid g3" id="o-list"></div>
+  </div></section>
+</div>
+
+<!-- RESOURCES -->
+<div class="page" data-route="/resources" data-title="Resources">
+  <div class="page-head"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> / Resources</div><h1 class="display">NASA and U.S. Government resources</h1><p>Public links. Members get the full curated library, toolkits and webinar archive.</p></div></div>
+  <section class="block"><div class="wrap grid g3" id="res-list"></div></section>
+</div>
+
+<!-- STORIES (Stage 2) -->
+<div class="page" data-route="/stories" data-title="Stories">
+  <div class="page-head"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> / Stories</div><h1 class="display">Stories and media</h1><p>Partnership spotlights, country and participant success stories, videos, podcasts and State of Global Space infographics (Stage 2).</p></div></div>
+  <section class="block"><div class="wrap">
+    <div class="grid g3" id="story-list"></div>
+    <div class="notice" style="margin-top:1.4rem">Videos are consent-gated: no third-party player loads until the visitor chooses to play, and captions are required before publishing.</div>
+  </div></section>
+</div>
+
+<!-- CONTACT -->
+<div class="page" data-route="/contact" data-title="Contact and interest form">
+  <div class="page-head"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> / Contact</div><h1 class="display">Contact us or register your interest</h1><p>Protected against spam and automated abuse. In this preview, nothing is sent or stored.</p></div></div>
+  <section class="block"><div class="wrap grid g2">
+    <form id="contact" novalidate aria-describedby="c-note">
+      <p id="c-note" class="notice">Demo form: submitting shows the confirmation only. Fields marked * are required.</p>
+      <div class="field"><label for="c-name">Full name *</label><input id="c-name" type="text" autocomplete="name" required></div>
+      <div class="field"><label for="c-email">Email *</label><input id="c-email" type="email" autocomplete="email" required></div>
+      <div class="field"><label for="c-org">Organization</label><input id="c-org" type="text" autocomplete="organization"></div>
+      <div class="field"><label for="c-country">Country</label><input id="c-country" type="text" autocomplete="country-name"></div>
+      <div class="field"><label for="c-int">I'm interested in</label><select id="c-int"><option>Membership in the network</option><option>Partnership opportunities</option><option>Training or technical assistance</option><option>Exchanges and delegations</option><option>Media or general question</option></select></div>
+      <div class="field"><label for="c-msg">Message *</label><textarea id="c-msg" required></textarea></div>
+      <div class="hp" aria-hidden="true"><label for="c-web">Leave this field empty</label><input id="c-web" type="text" tabindex="-1" autocomplete="off"></div>
+      <div class="field"><label style="font-weight:400"><input type="checkbox" id="c-consent" required> I agree that Meridian may use these details to reply, as described in the <a href="#/privacy">privacy notice</a>. *</label></div>
+      <div id="c-err" role="alert" style="color:#a1121f;font-weight:600"></div>
+      <button class="btn primary" type="submit">Send</button>
+    </form>
+    <div>
+      <div class="card"><h3>How your details are handled</h3><p>Stored in the United States, encrypted, visible only to Meridian administrators and kept for 24 months unless you ask us to delete them sooner.</p><p>Protected by a web application firewall, rate limits and a hidden spam trap. No CAPTCHA puzzle for most visitors.</p></div>
+      <div class="card" style="margin-top:1rem"><h3>Members</h3><p>Already approved? <a href="#/members">Sign in to the member platform</a>.</p></div>
+    </div>
+  </div></section>
+</div>
+
+<!-- PRIVACY -->
+<div class="page" data-route="/privacy" data-title="Privacy notice">
+  <div class="page-head"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> / Privacy</div><h1 class="display">Privacy notice (outline)</h1><p>Placeholder outline. Meridian approves the final text.</p></div></div>
+  <section class="block"><div class="wrap"><ul>
+    <li>What we collect, why, and the legal basis (GDPR where it applies).</li>
+    <li>Where data is stored (United States) and who can see it.</li>
+    <li>How long we keep it: contact forms 24 months; inactive member accounts deactivated after 12 months.</li>
+    <li>Your rights: access, correct, export or delete your data, from your account or by request.</li>
+    <li>Cookies: analytics stay off until you choose. <button class="btn outline small" type="button" data-open-cookies>Cookie settings</button></li>
+  </ul></div></section>
+</div>
+
+<!-- MEMBER SIGN-IN -->
+<div class="page" data-route="/members" data-title="Member sign-in">
+  <div class="page-head"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> / Members</div><h1 class="display">Member platform</h1><p>For approved members and Meridian staff. This preview has no real sign-in and asks for no password.</p></div></div>
+  <section class="block"><div class="wrap grid g2">
+    <div class="card">
+      <h3>Members</h3>
+      <p>Members sign in with their email and password, then confirm with an authenticator app or passkey (two-step sign-in).</p>
+      <p class="hint">Step 2 in the live platform:</p>
+      <div class="mfa" aria-hidden="true"><span>4</span><span>8</span><span>1</span><span>•</span><span>•</span><span>•</span></div>
+      <p><a class="btn primary" href="#/m/home">Open the demo member area</a></p>
+    </div>
+    <div class="card">
+      <h3>Meridian staff</h3>
+      <p>Staff use single sign-on with Meridian's Microsoft Entra ID account, including Meridian's own MFA and access policies. Leavers lose access when IT disables their account.</p>
+      <p><a class="btn outline" href="#/m/home" data-role-link="admin">Demo: enter as a Meridian administrator</a></p>
+      <p class="hint">Vendor support uses named, logged accounts only.</p>
+    </div>
+  </div></section>
+</div>
+
+<!-- MEMBER AREA -->
+<div class="page" data-route="/m" data-title="Member area">
+  <div class="m-top"><div class="wrap"><b>Member platform</b><span class="tag gold">Demo</span><span class="who" id="m-who"></span></div></div>
+  <div class="wrap">
+    <div class="m-shell">
+      <nav class="m-nav" aria-label="Member platform">
+        <a href="#/m/home">Member home</a>
+        <a href="#/m/directory">Member directory</a>
+        <a href="#/m/library">Resource library</a>
+        <a href="#/m/requests">Request portal</a>
+        <a href="#/m/partners">Partnership database</a>
+        <a href="#/m/mel" data-min-role="moderator">Program reporting (MEL)</a>
+        <a href="#/m/moderation" data-min-role="moderator">Moderation queue</a>
+        <a href="#/m/members-admin" data-min-role="admin">Membership approvals</a>
+        <a href="#/">Sign out (demo)</a>
+      </nav>
+      <div>
+        <div class="rolebar">
+          <fieldset><legend>Preview as:</legend>
+            <input type="radio" name="role" id="r-member" value="member" checked><label for="r-member">Member</label>
+            <input type="radio" name="role" id="r-mod" value="moderator"><label for="r-mod">Moderator</label>
+            <input type="radio" name="role" id="r-admin" value="admin"><label for="r-admin">Administrator</label>
+          </fieldset>
+          <span class="hint" style="margin:0">Menus and actions change by role (least privilege).</span>
+        </div>
+        <div id="m-view"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div><h2 class="display" style="font-size:1.4rem">Project Constellation</h2><p>[Funding acknowledgment and disclaimer text to be provided by Meridian.]</p></div>
+      <div><h2>Explore</h2><ul><li><a href="#/events">Events</a></li><li><a href="#/opportunities">Opportunities</a></li><li><a href="#/resources">Resources</a></li><li><a href="#/stories">Stories</a></li></ul></div>
+      <div><h2>Site</h2><ul><li><a href="#/privacy">Privacy notice</a></li><li><a href="#/contact">Contact</a></li><li><button class="btn outline small" type="button" data-open-cookies>Cookie settings</button></li><li>Newsletter / listserv sign-up (members)</li></ul></div>
+    </div>
+    <div class="fineprint">Concept preview prepared by AMPLIFYE LLC (amplifye.tech) for Meridian International Center's Project Constellation RFP, December 2026. Not an official Meridian or U.S. Government site. All names, organizations, listings and figures are placeholders, except the 2027 U.S. Space Forum referenced in the RFP. Single file, no trackers, no third-party scripts.</div>
+  </div>
+</footer>
+
+<div class="cookie" id="cookie" role="dialog" aria-labelledby="ck-h" aria-describedby="ck-p" hidden>
+  <h2 id="ck-h">Your privacy choices</h2>
+  <p id="ck-p">We use privacy-respecting analytics only if you agree. Essential cookies keep the site secure. Preview only: your choice isn't stored.</p>
+  <div class="row"><button class="btn primary small" type="button" data-ck="accept">Allow analytics</button><button class="btn outline small" type="button" data-ck="decline">Essential only</button></div>
+</div>
+
+<div class="tour"><button class="btn primary small" type="button" aria-expanded="false" aria-controls="tour-panel" id="tour-btn">What this preview shows</button></div>
+<div class="tour-panel" id="tour-panel" role="region" aria-label="What this preview shows">
+  <h2>Mapped to the RFP</h2>
+  <ul>
+    <li><b>Stage 1:</b> homepage and overview, events calendar with filters, opportunities, NASA/USG resources, protected contact and interest form, privacy and consent.</li>
+    <li><b>Stage 2:</b> stories, spotlights, video and podcast templates, infographics, pathway to the member platform.</li>
+    <li><b>Stage 3 (demo):</b> member directory with visibility controls, resource library, request portal with moderator pre-approval, partnership database with matches, MEL reporting with logged exports, membership approvals with audit trail.</li>
+    <li><b>Security:</b> two-step sign-in, Entra ID SSO for staff, role-based menus, no passwords collected in this preview.</li>
+    <li><b>Accessibility:</b> skip link, keyboard focus, labelled forms, live regions, reduced motion, high contrast (WCAG 2.1 AA patterns).</li>
+    <li><b>Standards:</b> semantic HTML5, U.S. Web Design System-informed patterns, no third-party scripts or trackers, loads in well under 2 seconds.</li>
+  </ul>
+  <p class="hint">The live build uses Wagtail CMS on AWS in a Meridian-owned account. This preview is a single static page.</p>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+"use strict";
+var $=function(s,el){return (el||document).querySelector(s)}, $$=function(s,el){return Array.prototype.slice.call((el||document).querySelectorAll(s))};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function toast(msg){var t=$("#toast");t.textContent=msg;t.classList.add("show");clearTimeout(toast.h);toast.h=setTimeout(function(){t.classList.remove("show")},4200)}
+
+/* stars */
+(function(){var g=document.getElementById("starfield");if(!g)return;var out="",seed=11;function r(){seed=(seed*9301+49297)%233280;return seed/233280}
+for(var i=0;i<140;i++){out+='<circle cx="'+(r()*1440).toFixed(1)+'" cy="'+(r()*620).toFixed(1)+'" r="'+(r()*1.2+.3).toFixed(2)+'" fill="#fff" opacity="'+(r()*.6+.15).toFixed(2)+'"/>'}g.innerHTML=out})();
+
+/* data (placeholders) */
+var EVENTS=[
+ {d:"2027-01-27",t:"Webinar: Introduction to the Project Constellation network",type:"Webinar",fmt:"Virtual",where:"Online",note:"Sample event"},
+ {d:"2027-02-17",t:"Training: Space policy and licensing fundamentals",type:"Training",fmt:"Virtual",where:"Online, 3 sessions",note:"Sample event"},
+ {d:"2027-03-10",t:"Webinar: Earth observation data for agriculture and climate",type:"Webinar",fmt:"Virtual",where:"Online",note:"Sample event"},
+ {d:"2027-04-14",t:"Delegation: U.S. industry and university visits",type:"Delegation",fmt:"In person",where:"United States (cities TBC)",note:"Sample event"},
+ {d:"2027-06-01",t:"2027 U.S. Space Forum",type:"Forum",fmt:"In person",where:"Vienna, Austria",note:"June 2027 (dates to be confirmed)"}
+];
+var OPPS=[
+ {k:"Partnership",t:"Satellite ground-station partnership",d:"A participating agency seeks a U.S. partner for ground-station operations and training.",tags:["Earth observation","Operations"]},
+ {k:"Training",t:"Space situational awareness short course",d:"Six-week virtual course with U.S. technical experts for agency staff.",tags:["SSA","Safety"]},
+ {k:"Exchange",t:"Early-career engineer exchange",d:"Placements with U.S. companies and labs for emerging space professionals.",tags:["Talent","Exchange"]},
+ {k:"Academic",t:"University research collaboration call",d:"Joint small-satellite research between U.S. and partner universities.",tags:["CubeSat","Research"]},
+ {k:"Commercial",t:"Launch services market briefing",d:"Briefing for agencies planning first missions, with U.S. launch providers.",tags:["Launch","Market"]},
+ {k:"Partnership",t:"Space weather data sharing",d:"Interest in data-sharing arrangements and forecasting capacity building.",tags:["Space weather","Data"]}
+];
+var RES=[
+ {t:"NASA",u:"https://www.nasa.gov/",d:"U.S. civil space agency: missions, data and international partnerships."},
+ {t:"U.S. Department of State",u:"https://www.state.gov/",d:"U.S. foreign policy, including space diplomacy."},
+ {t:"NASA Earthdata",u:"https://www.earthdata.nasa.gov/",d:"Open Earth-science data and tools."},
+ {t:"NOAA",u:"https://www.noaa.gov/",d:"Weather, climate and space-weather services."},
+ {t:"U.S. Geological Survey: Landsat",u:"https://www.usgs.gov/landsat-missions",d:"Free Landsat satellite imagery."},
+ {t:"Federal Aviation Administration: Commercial Space",u:"https://www.faa.gov/space",d:"U.S. commercial launch and reentry licensing."}
+];
+var STORIES=[
+ {k:"Partnership spotlight",t:"From workshop to ground station: a sample partnership story",m:"Article"},
+ {k:"Country success story",t:"How a new space agency built its first data team (sample)",m:"Video, 3 min, captioned"},
+ {k:"Podcast",t:"Constellation Conversations, episode 1 (sample)",m:"Podcast, 24 min, transcript"},
+ {k:"Infographic",t:"State of Global Space (provided by Meridian)",m:"Infographic, accessible text version"},
+ {k:"Participant story",t:"An exchange alumna on what she brought home (sample)",m:"Article"},
+ {k:"Commercial",t:"What U.S. companies look for in international partners (sample)",m:"Article"}
+];
+var MON=["JAN","FEB","MAR","APR","MAY","JUN","JUL","AUG","SEP","OCT","NOV","DEC"],MONL=["January","February","March","April","May","June","July","August","September","October","November","December"];
+function dparts(s){var p=s.split("-");return{y:+p[0],m:+p[1]-1,d:+p[2]}}
+
+/* home */
+$("#mini-events").innerHTML=EVENTS.slice(0,3).map(function(e){var p=dparts(e.d);return '<div class="up"><div class="date"><span>'+MON[p.m]+'</span>'+p.d+'</div><div><a href="#/events">'+esc(e.t)+'</a><p>'+esc(e.type)+' · '+esc(e.fmt)+' · '+esc(e.note)+'</p></div></div>'}).join("");
+$("#home-opps").innerHTML=OPPS.slice(0,3).map(oppCard).join("");
+$("#home-res").innerHTML=RES.slice(0,4).map(function(r){return '<li class="up"><div><a href="'+r.u+'" rel="noopener" target="_blank">'+esc(r.t)+' ↗<span class="sr-only"> (opens in a new tab)</span></a><p>'+esc(r.d)+'</p></div></li>'}).join("");
+$("#home-stories").innerHTML=STORIES.slice(1,4).map(storyCard).join("");
+function oppCard(o){return '<article class="card"><p><span class="tag">'+esc(o.k)+'</span></p><h3>'+esc(o.t)+'</h3><p>'+esc(o.d)+'</p><p>'+o.tags.map(function(t){return '<span class="tag gray">'+esc(t)+'</span>'}).join("")+'</p><a class="more" href="#/contact">Express interest</a></article>'}
+function storyCard(s){return '<article class="card"><p><span class="tag">'+esc(s.k)+'</span></p><h3>'+esc(s.t)+'</h3><p>'+esc(s.m)+'</p><a class="more" href="#/stories">View</a></article>'}
+
+/* events */
+function renderEvents(){var ty=$("#f-type").value,fm=$("#f-format").value;var list=EVENTS.filter(function(e){return(!ty||e.type===ty)&&(!fm||e.fmt===fm)});
+ $("#ev-count").textContent=list.length+" event"+(list.length===1?"":"s")+" shown";var html="",cur="";
+ list.forEach(function(e){var p=dparts(e.d),key=MONL[p.m]+" "+p.y;if(key!==cur){cur=key;html+='<h2 class="ev-month">'+key+'</h2>'}
+  html+='<article class="ev"><div class="date"><span>'+MON[p.m]+'</span>'+p.d+'</div><div><h3>'+esc(e.t)+'</h3><p><span class="tag blue">'+esc(e.type)+'</span>'+esc(e.fmt)+' · '+esc(e.where)+' · '+esc(e.note)+'</p></div><a class="btn outline small" href="#/contact">Register interest</a></article>'});
+ $("#ev-list").innerHTML=html||'<p class="empty">No events match these filters.</p>'}
+$("#f-type").addEventListener("change",renderEvents);$("#f-format").addEventListener("change",renderEvents);renderEvents();
+
+/* opportunities */
+function renderOpps(){var k=$("#o-kind").value,q=$("#o-q").value.trim().toLowerCase();var list=OPPS.filter(function(o){return(!k||o.k===k)&&(!q||(o.t+" "+o.d+" "+o.tags.join(" ")).toLowerCase().indexOf(q)>-1)});
+ $("#o-count").textContent=list.length+" opportunit"+(list.length===1?"y":"ies")+" shown";$("#o-list").innerHTML=list.map(oppCard).join("")||'<p class="empty">No opportunities match. Try another word.</p>'}
+$("#o-kind").addEventListener("change",renderOpps);$("#o-q").addEventListener("input",renderOpps);renderOpps();
+
+$("#res-list").innerHTML=RES.map(function(r){return '<article class="card"><h3><a href="'+r.u+'" rel="noopener" target="_blank">'+esc(r.t)+'<span class="sr-only"> (opens in a new tab)</span></a></h3><p>'+esc(r.d)+'</p></article>'}).join("")+'<article class="card" style="background:#f0f3f9"><h3>Member library</h3><p>Curated tools, policies, toolkits and the webinar archive for approved members.</p><p><a href="#/members">Member sign-in</a></p></article>';
+$("#story-list").innerHTML=STORIES.map(storyCard).join("");
+
+/* contact form */
+$("#contact").addEventListener("submit",function(ev){ev.preventDefault();var err=[];if(!$("#c-name").value.trim())err.push("full name");if(!/^\S+@\S+\.\S+$/.test($("#c-email").value))err.push("a valid email");if(!$("#c-msg").value.trim())err.push("a message");if(!$("#c-consent").checked)err.push("your agreement to the privacy notice");
+ if($("#c-web").value){return}
+ if(err.length){$("#c-err").textContent="Please add "+err.join(", ")+".";return}$("#c-err").textContent="";this.reset();toast("Thanks. In the live site, Meridian would receive this and reply. (Preview: nothing was sent or stored.)")});
+
+/* cookies */
+var ck=$("#cookie");setTimeout(function(){ck.hidden=false},900);
+$$("[data-ck]").forEach(function(b){b.addEventListener("click",function(){ck.hidden=true;toast(b.getAttribute("data-ck")==="accept"?"Analytics allowed (preview only, not stored).":"Essential cookies only. Analytics stay off.")})});
+$$("[data-open-cookies]").forEach(function(b){b.addEventListener("click",function(){ck.hidden=false;$("[data-ck]",ck).focus()})});
+
+/* tour */
+$("#tour-btn").addEventListener("click",function(){var p=$("#tour-panel"),o=!p.classList.contains("open");p.classList.toggle("open",o);this.setAttribute("aria-expanded",String(o))});
+
+/* menu */
+$(".menu-toggle").addEventListener("click",function(){var n=$("#mainnav"),o=!n.classList.contains("open");n.classList.toggle("open",o);this.setAttribute("aria-expanded",String(o))});
+
+/* ---------- member area (demo) ---------- */
+var ROLE="member",RANK={member:1,moderator:2,admin:3},AUDIT=[];
+var who={member:"sample.member@agency.example",moderator:"moderator@meridian.example",admin:"admin@meridian.example"};
+function now(){var d=new Date();return d.toISOString().replace("T"," ").slice(0,19)+"Z"}
+function audit(a){AUDIT.unshift(now()+"  "+who[ROLE]+" ("+ROLE+")  "+a)}
+var PEOPLE=[
+ {n:"Dr. A. Example",o:"National space agency (sample), West Africa",r:"Director, Earth observation",sec:"Government",vis:"members"},
+ {n:"B. Placeholder",o:"Small-satellite company (sample), United States",r:"Head of partnerships",sec:"Industry",vis:"hidden"},
+ {n:"C. Demo",o:"Technical university (sample), Southeast Asia",r:"Professor, aerospace",sec:"Academia",vis:"members"},
+ {n:"D. Sample",o:"Ministry of science (sample), Latin America",r:"Space policy advisor",sec:"Government",vis:"hidden"}
+];
+var NEEDS=[
+ {id:"N-12",who:"National space agency (sample)",need:"Ground-station operations training",domain:"Earth observation",stage:"Planning"},
+ {id:"N-15",who:"Ministry of science (sample)",need:"Space law and licensing advice",domain:"Policy",stage:"Early"}
+];
+var CAPS=[
+ {id:"C-31",who:"U.S. company (sample)",cap:"Ground-station-as-a-service and operator training",domain:"Earth observation",stage:"Planning"},
+ {id:"C-08",who:"U.S. university (sample)",cap:"Space law clinic and short courses",domain:"Policy",stage:"Early"},
+ {id:"C-22",who:"U.S. company (sample)",cap:"Small-satellite buses",domain:"Manufacturing",stage:"Mission"}
+];
+var QUEUE=[
+ {id:"R-104",kind:"Technical assistance request",by:"Dr. A. Example",sum:"Support to set up an Earth-observation data team",files:"1 file, malware scan passed",status:"Pending"},
+ {id:"P-77",kind:"Partnership post",by:"C. Demo",sum:"Seeking U.S. university partner for CubeSat payload",files:"None",status:"Pending"}
+];
+var APPS=[
+ {n:"E. Applicant",o:"Space agency (sample)",c:"Country listed in program",status:"Pending vetting"},
+ {n:"F. Applicant",o:"Private company (sample)",c:"Country listed in program",status:"Pending vetting"}
+];
+function allowed(min){return RANK[ROLE]>=RANK[min||"member"]}
+function mviews(){return{
+ home:function(){return '<h1 class="m-h1">Welcome back</h1><p class="hint">Signed in as '+who[ROLE]+' with two-step sign-in. Session ends after 30 minutes idle for staff roles.</p><div class="grid g4" style="margin:1rem 0"><div class="kpi"><b>3</b><span>new opportunities match your profile</span></div><div class="kpi"><b>1</b><span>request in review</span></div><div class="kpi"><b>2</b><span>webinars this month</span></div><div class="kpi"><b>5</b><span>suggested contacts</span></div></div><div class="grid g2"><div class="card"><h3>Suggested matches</h3><p>U.S. company (sample): ground-station training, matched on <span class="tag">Earth observation</span><span class="tag gray">Planning stage</span></p><p><a href="#/m/partners">Open the partnership database</a></p></div><div class="card"><h3>Communications toolkits</h3><p>Message kits and templates for working with U.S. embassies, companies and universities.</p><p><a href="#/m/library">Open the library</a> · <button class="btn outline small" type="button" id="listserv">Join the listserv</button></p></div></div>'},
+ directory:function(){return '<h1 class="m-h1">Member directory</h1><div class="filters"><div style="flex:1;min-width:220px"><label for="d-q">Search members</label><input id="d-q" type="search" placeholder="Name, organization or topic"></div><div><label for="d-s">Sector</label><select id="d-s"><option value="">All</option><option>Government</option><option>Industry</option><option>Academia</option></select></div></div><div class="grid g2" id="d-list"></div><p class="hint">Members choose who can see their contact details: all members, their group, or nobody.</p>'},
+ library:function(){return '<h1 class="m-h1">Resource library</h1><table><caption class="sr-only">Library items</caption><thead><tr><th scope="col">Item</th><th scope="col">Type</th><th scope="col">Audience</th></tr></thead><tbody><tr><td>Space policy primer (sample)</td><td>Guide</td><td>All members</td></tr><tr><td>Webinar: Earth observation for agriculture (sample)</td><td>Recording, captioned</td><td>All members</td></tr><tr><td>Embassy engagement toolkit (sample)</td><td>Toolkit</td><td>All members</td></tr><tr><td>Delegation briefing pack (sample)</td><td>Document</td><td>Member group: delegation participants</td></tr></tbody></table>'},
+ requests:function(){return '<h1 class="m-h1">Request portal</h1><p>Ask for technical assistance, propose follow-on work, flag training needs, request a connection to a U.S. partner or express interest in future delegations.</p><form id="req" class="card" novalidate><div class="field"><label for="q-type">Request type</label><select id="q-type"><option>Technical assistance</option><option>Follow-on engagement</option><option>Training need</option><option>Connection to a U.S. partner</option><option>Delegation or exchange interest</option></select></div><div class="field"><label for="q-sum">Summary</label><textarea id="q-sum" required></textarea></div><div class="field"><label for="q-file">Attachment</label><input id="q-file" type="file" disabled aria-describedby="q-fh"><p id="q-fh" class="hint">Uploads are scanned for malware before a moderator can open them. Disabled in this preview.</p></div><button class="btn primary" type="submit">Submit for review</button></form><h2 style="font-size:1.1rem;margin-top:1.4rem">My requests</h2><table><thead><tr><th scope="col">ID</th><th scope="col">Type</th><th scope="col">Status</th></tr></thead><tbody id="my-req"><tr><td>R-104</td><td>Technical assistance</td><td><span class="tag gold">Pending moderator review</span></td></tr></tbody></table>'},
+ partners:function(){var rows=NEEDS.map(function(n){var m=CAPS.filter(function(c){return c.domain===n.domain});return '<tr><td><b>'+n.id+'</b> '+esc(n.need)+'<br><span class="hint">'+esc(n.who)+'</span></td><td>'+(m.length?m.map(function(c){return esc(c.cap)+' <span class="hint">('+esc(c.who)+')</span><br><span class="tag">'+esc(c.domain)+'</span>'+(c.stage===n.stage?'<span class="tag gray">Same stage</span>':'')}).join("<br>"):'<span class="hint">No match yet</span>')+'</td><td>'+(m.length?'<button class="btn outline small" type="button" data-intro="'+n.id+'">Request introduction</button>':'')+'</td></tr>'}).join("");
+  return '<h1 class="m-h1">Partnership database</h1><p>International needs and U.S. capabilities, matched on domain and project stage. Moderators approve posts and broker introductions; outcomes are tracked over time.</p><table><caption class="sr-only">Needs and suggested matches</caption><thead><tr><th scope="col">Need</th><th scope="col">Suggested U.S. capability</th><th scope="col">Action</th></tr></thead><tbody>'+rows+'</tbody></table>'},
+ mel:function(){if(!allowed("moderator"))return denied();var b=[["Logins (30 days)",82],["Library downloads",64],["Partnership leads",37],["TA requests",21],["Training sign-ups",48],["Follow-up outcomes",15]];var mx=82;
+  return '<h1 class="m-h1">Program reporting (MEL)</h1><p class="hint">Sample figures. Real-time, filterable by country, sector and period.</p><div class="bars" role="img" aria-label="Bar chart of sample program activity">'+b.map(function(x){return '<div class="barrow"><span>'+x[0]+'</span><div class="track"><div class="fill" style="width:'+(x[1]/mx*100)+'%"></div></div><b>'+x[1]+'</b></div>'}).join("")+'</div><p style="margin-top:1rem">'+(allowed("admin")?'<button class="btn primary" type="button" id="export">Export CSV (logged)</button>':'<span class="lock">Export is limited to administrators.</span>')+'</p>'},
+ moderation:function(){if(!allowed("moderator"))return denied();return '<h1 class="m-h1">Moderation queue</h1><table><thead><tr><th scope="col">Item</th><th scope="col">Submitted by</th><th scope="col">Files</th><th scope="col">Decision</th></tr></thead><tbody>'+QUEUE.map(function(q,i){return '<tr><td><b>'+q.id+'</b> '+esc(q.kind)+'<br><span class="hint">'+esc(q.sum)+'</span></td><td>'+esc(q.by)+'</td><td>'+esc(q.files)+'</td><td>'+(q.status==="Pending"?'<button class="btn primary small" type="button" data-q="'+i+'" data-d="Approved">Approve</button> <button class="btn outline small" type="button" data-q="'+i+'" data-d="Returned">Return with note</button>':'<span class="tag '+(q.status==="Approved"?"":"gold")+'">'+q.status+'</span>')+'</td></tr>'}).join("")+'</tbody></table>'+auditBox()},
+ "members-admin":function(){if(!allowed("admin"))return denied();return '<h1 class="m-h1">Membership approvals</h1><p>Meridian vets each applicant (identity, affiliation, program eligibility) before approval. Every decision is logged. Accounts inactive for 12 months are deactivated.</p><table><thead><tr><th scope="col">Applicant</th><th scope="col">Organization</th><th scope="col">Status</th><th scope="col">Decision</th></tr></thead><tbody>'+APPS.map(function(a,i){return '<tr><td>'+esc(a.n)+'</td><td>'+esc(a.o)+'</td><td>'+esc(a.status)+'</td><td>'+(a.status.indexOf("Pending")===0?'<button class="btn primary small" type="button" data-a="'+i+'" data-d="Approved">Approve</button> <button class="btn outline small" type="button" data-a="'+i+'" data-d="Denied">Deny</button>':'')+'</td></tr>'}).join("")+'</tbody></table>'+auditBox()}
+}}
+function denied(){return '<h1 class="m-h1">Not available for your role</h1><p>This area is limited to Meridian moderators and administrators. Switch the preview role above to see it.</p>'}
+function auditBox(){return '<h2 style="font-size:1.05rem;margin-top:1.4rem">Audit log</h2><div class="log" aria-live="polite">'+(AUDIT.length?AUDIT.map(esc).join("\n"):"No decisions yet in this session.")+'</div>'}
+var current="home";
+function renderMember(view){current=view;var mw=document.getElementById("m-who");if(mw)mw.textContent="Signed in (demo) as "+who[ROLE]+" · two-step sign-in";var v=mviews()[view];if(!v){view="home";v=mviews().home}
+ $("#m-view").innerHTML=v();
+ $$(".m-nav a").forEach(function(a){var min=a.getAttribute("data-min-role");a.hidden=!!min&&!allowed(min);a.removeAttribute("aria-current");if(a.getAttribute("href")==="#/m/"+view)a.setAttribute("aria-current","page")});
+ wireMember()}
+function wireMember(){
+ var dl=$("#d-list");if(dl){var draw=function(){var q=($("#d-q").value||"").toLowerCase(),s=$("#d-s").value;dl.innerHTML=PEOPLE.filter(function(p){return(!s||p.sec===s)&&(!q||(p.n+p.o+p.r).toLowerCase().indexOf(q)>-1)}).map(function(p){return '<article class="card"><div class="person"><div class="avatar" aria-hidden="true">'+p.n.replace(/[^A-Z]/g,"").slice(0,2)+'</div><div><h3>'+esc(p.n)+'</h3><p>'+esc(p.r)+'<br>'+esc(p.o)+'</p><p class="lock">'+(p.vis==="hidden"?"Contact details hidden by member":"Contact visible to members")+'</p></div></div></article>'}).join("")||'<p class="empty">No members match.</p>'};$("#d-q").addEventListener("input",draw);$("#d-s").addEventListener("change",draw);draw()}
+ var rq=$("#req");if(rq)rq.addEventListener("submit",function(e){e.preventDefault();if(!$("#q-sum").value.trim()){toast("Please add a short summary.");return}var id="R-"+(105+$$("#my-req tr").length);$("#my-req").insertAdjacentHTML("afterbegin",'<tr><td>'+id+'</td><td>'+esc($("#q-type").value)+'</td><td><span class="tag gold">Pending moderator review</span></td></tr>');audit("submitted request "+id);rq.reset();toast("Request "+id+" sent to a Meridian moderator for review.")});
+ $$("[data-intro]").forEach(function(b){b.addEventListener("click",function(){audit("requested introduction for "+b.getAttribute("data-intro"));b.outerHTML='<span class="tag gold">Sent to moderator</span>';toast("Introduction request sent. A moderator brokers it and tracks the outcome.")})});
+ var ex=$("#export");if(ex)ex.addEventListener("click",function(){audit("exported MEL report (CSV)");toast("Export logged: "+who[ROLE]+" at "+now()+". (Preview: no file created.)")});
+ $$("[data-q]").forEach(function(b){b.addEventListener("click",function(){var q=QUEUE[+b.getAttribute("data-q")];q.status=b.getAttribute("data-d");audit(q.status.toLowerCase()+" "+q.id);renderMember(current);toast(q.id+" "+q.status.toLowerCase()+". Logged.")})});
+ $$("[data-a]").forEach(function(b){b.addEventListener("click",function(){var a=APPS[+b.getAttribute("data-a")];a.status=b.getAttribute("data-d");audit(a.status.toLowerCase()+" membership for "+a.n);renderMember(current);toast("Membership "+a.status.toLowerCase()+". Logged with reason in the live platform.")})});
+ var ls=$("#listserv");if(ls)ls.addEventListener("click",function(){toast("In the live platform this signs you up through Meridian's email platform.")});
+}
+$$("input[name=role]").forEach(function(r){r.addEventListener("change",function(){ROLE=r.value;renderMember(current)})});
+$$("[data-role-link]").forEach(function(a){a.addEventListener("click",function(){ROLE=a.getAttribute("data-role-link");$("#r-"+(ROLE==="admin"?"admin":ROLE==="moderator"?"mod":"member")).checked=true})});
+
+/* router */
+function route(){var h=location.hash.replace(/^#/,"")||"/";var base=h.indexOf("/m/")===0?"/m":h;var sub=h.indexOf("/m/")===0?h.slice(3):null;
+ var page=$('.page[data-route="'+base+'"]')||$('.page[data-route="/"]');
+ $$(".page").forEach(function(p){p.classList.toggle("active",p===page)});
+ if(sub!==null)renderMember(sub||"home");
+ document.title=(page.getAttribute("data-title")||"")+" | Project Constellation (concept preview)";
+ $$("nav.main a").forEach(function(a){a.removeAttribute("aria-current");if(a.getAttribute("href")==="#"+base&&base!=="/")a.setAttribute("aria-current","page")});
+ $("#mainnav").classList.remove("open");$(".menu-toggle").setAttribute("aria-expanded","false");
+ if(route.started){window.scrollTo(0,0);$("#main").focus({preventScroll:true})}route.started=true}
+window.addEventListener("hashchange",route);route();
+})();
+</script>
+</body>
+</html>
